@@ -1,0 +1,613 @@
+fileFormatVersion: 2
+guid: 192a5dc92a505434b9b2f7d19293b3c7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3860332937585909285
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_0"
+  - first:
+      213: 8574540455795535230
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_1"
+  - first:
+      213: 2274804863647726096
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_2"
+  - first:
+      213: 1079497424328575725
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_3"
+  - first:
+      213: 6886492574918417218
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_4"
+  - first:
+      213: -1533329675812807602
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_5"
+  - first:
+      213: -4771644780379847225
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_6"
+  - first:
+      213: 1747297838444876385
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_7"
+  - first:
+      213: 3897492539188104875
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_8"
+  - first:
+      213: 3953034437391748793
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_9"
+  - first:
+      213: -5076707844574024151
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_10"
+  - first:
+      213: 5993616344734485404
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_11"
+  - first:
+      213: 6589453393765390647
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_12"
+  - first:
+      213: -5872887173071655414
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_13"
+  - first:
+      213: 7442955668401854809
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_14"
+  - first:
+      213: -5772380726414852806
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_15"
+  - first:
+      213: 2937376993903731031
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_16"
+  - first:
+      213: -7606489082955361096
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_17"
+  - first:
+      213: -8487765642525747294
+    second: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_18"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 812
+        width: 749
+        height: 402
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1a37c65a75d6ac0800000000000000
+      internalID: -3860332937585909285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_1"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1192
+        height: 817
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7da8eb5d13eef670800000000000000
+      internalID: 8574540455795535230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_2"
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 1067
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01abd0798fab19f10800000000000000
+      internalID: 2274804863647726096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_3"
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 883
+        width: 36
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deacd0120352bfe00800000000000000
+      internalID: 1079497424328575725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_4"
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 901
+        width: 252
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b906cb28cb19f50800000000000000
+      internalID: 6886492574918417218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_5"
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 78
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4cdc95a8c488bae0800000000000000
+      internalID: -1533329675812807602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_6"
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 95
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5cc1f7a56b7cdb0800000000000000
+      internalID: -4771644780379847225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_7"
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 87
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16290516026af3810800000000000000
+      internalID: 1747297838444876385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_8"
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 77
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baeca0980dca61630800000000000000
+      internalID: 3897492539188104875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_9"
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 79
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be0f9170effbd630800000000000000
+      internalID: 3953034437391748793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_10"
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 79
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ee9b7ec19eb89b0800000000000000
+      internalID: -5076707844574024151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_11"
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 79
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9bcfdb5f4a9d2350800000000000000
+      internalID: 5993616344734485404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_12"
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 77
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739d06ff2f0727b50800000000000000
+      internalID: 6589453393765390647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_13"
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 63
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ead136b305f7ea0800000000000000
+      internalID: -5872887173071655414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_14"
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 69
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9599216feb0ba4760800000000000000
+      internalID: 7442955668401854809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_15"
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 47
+        width: 48
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d3bbd005264efa0800000000000000
+      internalID: -5772380726414852806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_16"
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 65
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751690520d8a3c820800000000000000
+      internalID: 2937376993903731031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_17"
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 49
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b41f8eda72507690800000000000000
+      internalID: -7606489082955361096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_18"
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 31
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7dc744e16653a80800000000000000
+      internalID: -8487765642525747294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_0": -3860332937585909285
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_1": 8574540455795535230
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_10": -5076707844574024151
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_11": 5993616344734485404
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_12": 6589453393765390647
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_13": -5872887173071655414
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_14": 7442955668401854809
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_15": -5772380726414852806
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_16": 2937376993903731031
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_17": -7606489082955361096
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_18": -8487765642525747294
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_2": 2274804863647726096
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_3": 1079497424328575725
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_4": 6886492574918417218
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_5": -1533329675812807602
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_6": -4771644780379847225
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_7": 1747297838444876385
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_8": 3897492539188104875
+      "\u041A\u0440\u0430\u0441\u043D\u0430\u044F \u0440\u0430\u043B\u043B\u0438\u0439\u043D\u0430\u044F Lada Niva-3_9": 3953034437391748793
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

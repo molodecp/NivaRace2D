@@ -1,0 +1,639 @@
+fileFormatVersion: 2
+guid: 36b987552b5fc564d9907107efd19b56
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8909595881932313831
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_0"
+  - first:
+      213: 7310078814062796364
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_1"
+  - first:
+      213: 8448121470318570418
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_2"
+  - first:
+      213: 7321995178330346302
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_3"
+  - first:
+      213: -6822625119450230581
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_4"
+  - first:
+      213: -2225591944180988643
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_5"
+  - first:
+      213: -1494933317931265755
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_6"
+  - first:
+      213: -4775265848508578545
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_7"
+  - first:
+      213: 1082651344182260020
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_8"
+  - first:
+      213: -2488470146158008141
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_9"
+  - first:
+      213: 1850067967487430561
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_10"
+  - first:
+      213: 8631370060228619663
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_11"
+  - first:
+      213: -7180454865057829624
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_12"
+  - first:
+      213: 1166777342552994039
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_13"
+  - first:
+      213: -5217759880506171160
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_14"
+  - first:
+      213: 6615792219451571150
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_15"
+  - first:
+      213: 7925601251468784357
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_16"
+  - first:
+      213: -8177173321333590180
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_17"
+  - first:
+      213: -6039624504914130158
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_18"
+  - first:
+      213: -4950952690554287411
+    second: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_19"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1960
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 658
+        width: 1169
+        height: 575
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b242d10c1ca5480800000000000000
+      internalID: -8909595881932313831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_1"
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 761
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e525073fd927560800000000000000
+      internalID: 7310078814062796364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_2"
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 676
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb60b997b1cd3570800000000000000
+      internalID: 8448121470318570418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_3"
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 744
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33d08332d3fc9560800000000000000
+      internalID: 7321995178330346302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_4"
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 696
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc013870a9a2151a0800000000000000
+      internalID: -6822625119450230581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_5"
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 730
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d150f102beb1d11e0800000000000000
+      internalID: -2225591944180988643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_6"
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 718
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5219fcd511ee04be0800000000000000
+      internalID: -1494933317931265755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_7"
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 728
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05879fd209dabdb0800000000000000
+      internalID: -4775265848508578545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_8"
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 730
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431359159a9560f00800000000000000
+      internalID: 1082651344182260020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_9"
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 39
+        width: 1171
+        height: 615
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b86618269d277dd0800000000000000
+      internalID: -2488470146158008141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_10"
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 119
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afca6ca303cca910800000000000000
+      internalID: 1850067967487430561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_11"
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 114
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8d6edcb659c8c770800000000000000
+      internalID: 8631370060228619663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_12"
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 89
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80da08a0856e95c90800000000000000
+      internalID: -7180454865057829624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_13"
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 95
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f078daafc9313010800000000000000
+      internalID: 1166777342552994039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_14"
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 103
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e02527980bc697b0800000000000000
+      internalID: -5217759880506171160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_15"
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 103
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb343cb8f300db50800000000000000
+      internalID: 6615792219451571150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_16"
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 113
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e23039b8546dfd60800000000000000
+      internalID: 7925601251468784357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_17"
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 111
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c573c135038d48e80800000000000000
+      internalID: -8177173321333590180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_18"
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 144
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b49d71381fe2ca0800000000000000
+      internalID: -6039624504914130158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_19"
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 142
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca4fbb52ceaa4bb0800000000000000
+      internalID: -4950952690554287411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_0": -8909595881932313831
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_1": 7310078814062796364
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_10": 1850067967487430561
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_11": 8631370060228619663
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_12": -7180454865057829624
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_13": 1166777342552994039
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_14": -5217759880506171160
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_15": 6615792219451571150
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_16": 7925601251468784357
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_17": -8177173321333590180
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_18": -6039624504914130158
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_19": -4950952690554287411
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_2": 8448121470318570418
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_3": 7321995178330346302
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_4": -6822625119450230581
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_5": -2225591944180988643
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_6": -1494933317931265755
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_7": -4775265848508578545
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_8": 1082651344182260020
+      "\u041F\u044F\u0442\u0438\u0434\u0432\u0435\u0440\u043D\u0430\u044F \u0433\u0440\u0430\u0444\u0438\u0442\u043E\u0432\u0430\u044F Lada Niva VAZ-2131_9": -2488470146158008141
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

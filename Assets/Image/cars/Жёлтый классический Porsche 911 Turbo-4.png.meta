@@ -1,0 +1,717 @@
+fileFormatVersion: 2
+guid: 897485a0b41f7e74b905c1c6a1279197
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4361559714583855923
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_0"
+  - first:
+      213: -4191258147894034566
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_1"
+  - first:
+      213: -241595663004715311
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_2"
+  - first:
+      213: 4079050279844771484
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_3"
+  - first:
+      213: -403697365341078167
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_4"
+  - first:
+      213: 4015865582396257235
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_5"
+  - first:
+      213: 6019809831565692428
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_6"
+  - first:
+      213: -1566079300836343736
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_7"
+  - first:
+      213: 2232098847607069841
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_8"
+  - first:
+      213: -210065547852855585
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_9"
+  - first:
+      213: 7519039524030786162
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_10"
+  - first:
+      213: -7815905781136894633
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_11"
+  - first:
+      213: 126098125460534396
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_12"
+  - first:
+      213: 7816250093008868517
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_13"
+  - first:
+      213: -7770954511861731155
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_14"
+  - first:
+      213: 332452434336749038
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_15"
+  - first:
+      213: -5460035181781187505
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_16"
+  - first:
+      213: -2158772022524574047
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_17"
+  - first:
+      213: 2327630505733804584
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_18"
+  - first:
+      213: -134424212744278478
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_19"
+  - first:
+      213: 6694898477570240153
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_20"
+  - first:
+      213: -3170334447251018625
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_21"
+  - first:
+      213: 1314150044661593510
+    second: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_22"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 1600
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 547
+        width: 405
+        height: 625
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc33915c80a873c0800000000000000
+      internalID: -4361559714583855923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_1"
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 608
+        width: 616
+        height: 548
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f70d4bbe8a5d5c0800000000000000
+      internalID: -4191258147894034566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_2"
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 626
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d63457460ea5acf0800000000000000
+      internalID: -241595663004715311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_3"
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 618
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96fa172e92bb9830800000000000000
+      internalID: 4079050279844771484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_4"
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 616
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96d75169267c56af0800000000000000
+      internalID: -403697365341078167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_5"
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 746
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d3327068783bb730800000000000000
+      internalID: 4015865582396257235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_6"
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 730
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e80e1c529aa8350800000000000000
+      internalID: 6019809831565692428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_7"
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 602
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 840ce8f5c2b244ae0800000000000000
+      internalID: -1566079300836343736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_8"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1207
+        height: 573
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c9d2363120afe10800000000000000
+      internalID: 2232098847607069841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_9"
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 524
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6cea84f72b51df0800000000000000
+      internalID: -210065547852855585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_10"
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 112
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a2af90c9ef85860800000000000000
+      internalID: 7519039524030786162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_11"
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755d96d3a13588390800000000000000
+      internalID: -7815905781136894633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_12"
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 71
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74fae6b39dffb100800000000000000
+      internalID: 126098125460534396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_13"
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 77
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a4586d1c06e87c60800000000000000
+      internalID: 7816250093008868517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_14"
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 66
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da033c23b06082490800000000000000
+      internalID: -7770954511861731155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_15"
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 73
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee51b554abb1d9400800000000000000
+      internalID: 332452434336749038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_16"
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 65
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f440cc04eee0a34b0800000000000000
+      internalID: -5460035181781187505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_17"
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 63
+        width: 10
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a60f5e78408a02e0800000000000000
+      internalID: -2158772022524574047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_18"
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 65
+        width: 46
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82250a6dc976d4020800000000000000
+      internalID: 2327630505733804584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_19"
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 66
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e6a2604ed622ef0800000000000000
+      internalID: -134424212744278478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_20"
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 15
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ea0eab1be09ec50800000000000000
+      internalID: 6694898477570240153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_21"
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 14
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c2b6c0e95b004d0800000000000000
+      internalID: -3170334447251018625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_22"
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 11
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a53e91c08ccc3210800000000000000
+      internalID: 1314150044661593510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_0": -4361559714583855923
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_1": -4191258147894034566
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_10": 7519039524030786162
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_11": -7815905781136894633
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_12": 126098125460534396
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_13": 7816250093008868517
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_14": -7770954511861731155
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_15": 332452434336749038
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_16": -5460035181781187505
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_17": -2158772022524574047
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_18": 2327630505733804584
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_19": -134424212744278478
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_2": -241595663004715311
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_20": 6694898477570240153
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_21": -3170334447251018625
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_22": 1314150044661593510
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_3": 4079050279844771484
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_4": -403697365341078167
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_5": 4015865582396257235
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_6": 6019809831565692428
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_7": -1566079300836343736
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_8": 2232098847607069841
+      "\u0416\u0451\u043B\u0442\u044B\u0439 \u043A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 Porsche 911 Turbo-4_9": -210065547852855585
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
